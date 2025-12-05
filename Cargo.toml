@@ -1,0 +1,10 @@
+[package]
+name = "rust-nostr-wasm32-unknown-unknown-issue"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+nostr = "0.44"
